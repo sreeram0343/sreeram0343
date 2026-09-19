@@ -1,2 +1,2 @@
-I like AGI.
+I like ASI.
 
